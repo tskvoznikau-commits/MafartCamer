@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.mafart.camera'
+  compileSdk 35
+  defaultConfig { applicationId 'com.mafart.camera'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+  def x = '1.4.0'
+  implementation "androidx.camera:camera-camera2:$x"
+  implementation "androidx.camera:camera-lifecycle:$x"
+  implementation "androidx.camera:camera-video:$x"
+  implementation "androidx.camera:camera-view:$x"
+  implementation "androidx.camera:camera-mlkit-vision:$x"
+  implementation 'com.google.mlkit:face-detection:16.1.7'
+  implementation 'androidx.activity:activity:1.9.3'
+}
